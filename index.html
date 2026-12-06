@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFMRC Events &amp; Reminders</title>
+<meta name="theme-color" content="#5c4ab6">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://firestore.googleapis.com">
+<link rel="preconnect" href="https://script.google.com">
+<script src="config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple:#5c4ab6; --purple-dk:#4a3a9c; --purple-lt:#efecf8; --purple-xlt:#f6f4fc;
+    --lime:#c8e772; --lime-lt:#eef6d3; --lime-dk:#5e7a12;
+    --pink:#d9578f; --pink-lt:#fbe3ee;
+    --ink:#15131e; --text:#2b2838; --muted:#8a8597; --line:#e3dff2; --bg:#f6f4fc;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Plus Jakarta Sans',Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px}
+
+  /* ---------- header ---------- */
+  header{background:var(--purple);color:#fff;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:6px solid var(--lime)}
+  .brand{display:flex;align-items:center;gap:22px}
+  .logo{height:64px;width:auto;display:block}
+  .vdiv{width:1px;align-self:stretch;background:rgba(255,255,255,.35)}
+  .brand h1{margin:0;font-size:30px;font-weight:800;letter-spacing:-.8px;line-height:1.1}
+  .brand small{display:block;margin-top:4px;font-size:14px;font-weight:600;color:var(--lime);letter-spacing:1.2px;text-transform:uppercase}
+  .hright{display:flex;align-items:center;gap:12px;text-align:right}
+  .hright .asof{margin-right:10px}
+  .asof{font-size:13px;line-height:1.35;opacity:.9}.asof b{display:block;font-weight:700;opacity:1}
+  .hbtn{display:flex;align-items:center;gap:7px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75);border-radius:8px;padding:8px 14px;font-weight:700;font-size:14px;cursor:pointer}
+  .hbtn:hover{background:#fff;color:var(--purple)}
+  .who{border-left:1px solid rgba(255,255,255,.35);padding-left:22px;font-weight:700;font-size:15px}
+  .who span{display:block;font-weight:500;font-size:12px;opacity:.8}
+
+  .wrap{max-width:1500px;margin:0 auto;padding:24px 32px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 3px rgba(60,40,140,.04)}
+
+  /* ---------- alert ---------- */
+  .alert{background:#fff;border:1px solid var(--line);border-left:6px solid var(--pink);border-radius:12px;padding:14px 18px;margin-bottom:18px;display:none}
+  .alert b{color:var(--pink)}
+  .alert .chips{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+  .chip{background:var(--lime-lt);border:1px solid var(--lime);color:var(--ink);border-radius:14px;padding:4px 11px;font-size:12px;font-weight:600;cursor:pointer}
+  .chip.od{background:var(--pink-lt);border-color:var(--pink);color:var(--pink)}
+
+  /* ---------- filter bar ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;padding:22px 24px;margin-bottom:22px}
+  .fg label{display:block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#4b475a;margin-bottom:8px}
+  .fg select{min-width:150px}
+  .navs{display:flex;gap:8px;align-items:center;flex-wrap:nowrap}
+  .filters .sp{flex:1}
+  select,input,textarea,button{font-family:inherit;font-size:15px}
+  select,input,textarea{border:1px solid #cfcadf;border-radius:8px;padding:10px 12px;background:#fff;color:var(--ink)}
+  select{appearance:none;padding-right:36px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='%235c4ab6' stroke='%235c4ab6' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 14px center}
+  select:focus,input:focus,textarea:focus{outline:2px solid var(--purple);outline-offset:-1px;border-color:var(--purple)}
+  .btn{border:1px solid #cfcadf;background:#fff;color:var(--ink);border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600}
+  .btn:hover{background:var(--purple-xlt)}
+  .btn.outline{border:1.5px solid var(--purple);color:var(--purple)}
+  .btn.primary{background:var(--purple);border-color:var(--purple);color:#fff}
+  .btn.primary:hover{background:var(--purple-dk)}
+  .btn.done{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+  .btn.done:hover{background:#b9da5c}
+  .btn.danger{color:var(--pink);border-color:var(--pink)}
+  .btn.sm{padding:7px 14px;font-size:14px}
+
+  /* ---------- view toggle ---------- */
+  .seg{display:inline-flex;border:1px solid #cfcadf;border-radius:10px;overflow:hidden}
+  .seg button{border:none;background:#fff;padding:10px 16px;font-weight:700;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:7px}
+  .seg button+button{border-left:1px solid #cfcadf}
+  .seg button.on{background:var(--purple);color:#fff}
+  .seg svg{width:16px;height:16px}
+
+  /* ---------- list view ---------- */
+  .listcard{display:none;overflow:hidden}
+  .tblwrap{overflow:auto;max-height:760px}
+  table.mon{width:100%;border-collapse:collapse;font-size:13px}
+  table.mon th{position:sticky;top:0;background:var(--ink);color:#fff;text-align:left;font-weight:700;padding:11px 12px;white-space:nowrap;letter-spacing:.3px;z-index:1}
+  table.mon td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+  table.mon tr:nth-child(even) td{background:#fbfaff}
+  table.mon tbody tr{cursor:pointer}
+  table.mon tbody tr:hover td{background:var(--purple-lt)}
+  table.mon tr.today td{background:var(--lime-lt)}
+  table.mon td.nw{white-space:nowrap}
+  table.mon .ttl{font-weight:700;color:var(--ink);min-width:210px}
+  table.mon{min-width:1050px}
+  .tdot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;vertical-align:0}
+  .sbadge{font-size:11px;font-weight:800;padding:3px 9px;border-radius:6px;white-space:nowrap}
+  .s-Pending{background:var(--purple-lt);color:var(--purple)}
+  .s-Done{background:var(--ink);color:#fff}
+  .s-Cancelled{background:#ecebef;color:#8a8597;text-decoration:line-through}
+  .s-Overdue{background:var(--pink);color:#fff}
+  .s-Due{background:var(--lime);color:var(--ink)}
+  .rowbtn{border:1px solid var(--purple);background:#fff;color:var(--purple);border-radius:6px;font-size:11px;font-weight:700;padding:4px 9px;cursor:pointer;white-space:nowrap}
+  .rowbtn:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+  .listinfo{font-size:13px;font-weight:500;color:var(--muted);margin-left:6px}
+
+  /* ---------- select + add ---------- */
+  .addable{display:flex;gap:6px}
+  .addable select,.addable input{flex:1;min-width:0}
+  .plus{flex:0 0 42px;border:1.5px solid var(--purple);background:#fff;color:var(--purple);border-radius:8px;font-size:20px;font-weight:700;cursor:pointer;line-height:1}
+  .plus:hover{background:var(--purple);color:#fff}
+  .plus.ok{border-color:var(--lime);background:var(--lime);color:var(--ink)}
+  .plus.no{border-color:#cfcadf;color:var(--muted)}
+
+  /* ---------- employees manager ---------- */
+  .empbody{padding:16px 22px;overflow:auto}
+  .emphead{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+  .emphead input{flex:1}
+  .emptbl{width:100%;border-collapse:collapse;font-size:14px}
+  .emptbl th{text-align:left;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#4b475a;padding:6px 6px;border-bottom:2px solid var(--line)}
+  .emptbl td{padding:6px;border-bottom:1px solid var(--line)}
+  .emptbl input,.emptbl select{width:100%;font-size:14px;padding:8px 10px}
+  .emptbl select{padding-right:32px}
+  .emptbl td.nw{white-space:nowrap;width:1%}
+  .emptbl tr.inact input.en{color:var(--muted)}
+  .emptbl tr.newrow td{background:var(--lime-lt)}
+  .esave:disabled{opacity:.4;cursor:default}
+  .emphint{font-size:12px;color:var(--muted);margin-top:12px}
+
+  /* ---------- custom dialog (replaces browser alert/confirm) ---------- */
+  .dlg-bg{position:fixed;inset:0;background:rgba(21,19,30,.55);display:none;align-items:center;justify-content:center;z-index:90;padding:16px;backdrop-filter:blur(2px)}
+  .dlg-bg.show{display:flex;animation:fadeIn .15s ease}
+  .dlg{background:#fff;width:100%;max-width:500px;border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(21,19,30,.35);animation:popIn .18s ease}
+  .dlg-top{height:6px;background:var(--purple)}
+  .dlg.danger .dlg-top{background:var(--pink)}
+  .dlg.success .dlg-top,.dlg.warn .dlg-top{background:var(--lime)}
+  .dlg-body{padding:24px 26px 8px;display:flex;gap:16px;align-items:flex-start}
+  .dlg-icon{flex:0 0 44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--purple-lt);color:var(--purple)}
+  .dlg.danger .dlg-icon{background:var(--pink-lt);color:var(--pink)}
+  .dlg.success .dlg-icon,.dlg.warn .dlg-icon{background:var(--lime-lt);color:var(--lime-dk)}
+  .dlg-icon svg{width:24px;height:24px}
+  .dlg h4{margin:2px 0 6px;font-size:18px;font-weight:800;color:var(--ink);letter-spacing:-.3px}
+  .dlg p{margin:0;font-size:14px;line-height:1.55;color:#4b475a}
+  .dlg p b{color:var(--ink)}
+  .dlg-actions{padding:18px 26px 22px;display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+  .btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
+  .btn.pink:hover{background:#c4467c}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+
+  /* ---------- links ---------- */
+  .lnk{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--purple);background:var(--purple-lt);border:1px solid transparent;border-radius:6px;padding:3px 9px;text-decoration:none;white-space:nowrap}
+  .lnk:hover{background:var(--lime);color:var(--ink)}
+  .lnk svg{width:12px;height:12px}
+  .item .lnk{margin-top:6px}
+  .ev .li{display:inline-block;width:11px;height:11px;margin-left:4px;vertical-align:-1px;opacity:.9}
+  .form label .opt{font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+  .linkhint{font-size:12px;color:var(--muted);margin-top:5px;min-height:16px}
+  .linkhint a{color:var(--purple);font-weight:700}
+
+  /* ---------- layout ---------- */
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:22px;align-items:start}
+  @media(max-width:1100px){.layout{grid-template-columns:1fr}}
+  .calhead{display:flex;align-items:center;gap:10px;padding:16px 20px}
+  .calhead h2{margin:0;font-size:22px;font-weight:800;letter-spacing:-.5px;flex:1}
+
+  /* ---------- calendar ---------- */
+  .cal{overflow:hidden}
+  .dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+  .dow div{background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:11px 8px;text-align:center;letter-spacing:.5px}
+  .dow div.we{background:var(--purple)}
+  .cell{min-height:122px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;cursor:pointer}
+  .cell:nth-child(7n){border-right:none}
+  .cell.we{background:var(--purple-lt)}
+  .cell:hover{background:var(--purple-xlt)}
+  .cell.past{cursor:default}
+  .cell.past:hover{background:inherit}
+  .cell.we.past:hover{background:var(--purple-lt)}
+  .cell.out{background:#fbfaff;color:#c4c0d2}
+  .cell.out .ev{opacity:.55}
+  .cell.today{background:var(--lime-lt);box-shadow:inset 0 3px 0 var(--lime)}
+  .cell.today .dn{background:var(--purple);color:#fff}
+  .dn{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:13px;font-weight:700;font-size:13px}
+  .ev{display:block;margin-top:4px;padding:4px 7px;border-radius:6px;color:#fff;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+  .ev.done{opacity:.4;text-decoration:line-through}
+  .ev.cancel{opacity:.35;text-decoration:line-through;background:#9a96a8!important}
+  .ev.due{box-shadow:0 0 0 2px var(--lime)}
+  .ev .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:5px;animation:pulse 1.2s infinite}
+  @keyframes pulse{50%{opacity:.2}}
+  .more{font-size:11px;color:var(--muted);margin-top:3px;font-weight:600}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;font-weight:600;color:var(--muted);padding:12px 20px;border-top:1px solid var(--line)}
+  .legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+
+  /* ---------- side panels ---------- */
+  .side{display:flex;flex-direction:column;gap:22px}
+  .panel h3{margin:0;padding:18px 20px 12px;font-size:20px;font-weight:800;letter-spacing:-.4px;display:flex;align-items:baseline;gap:10px}
+  .panel h3 small{font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+  .panel .body{max-height:380px;overflow:auto;border-top:1px solid var(--line)}
+  .item{padding:12px 20px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
+  .item:last-child{border-bottom:none}
+  .item .bar{width:4px;align-self:stretch;border-radius:2px}
+  .item .info{flex:1;min-width:0;cursor:pointer}
+  .item .ttl{font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .item .meta{font-size:12px;color:var(--muted);margin-top:2px}
+  .badge{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;white-space:nowrap;letter-spacing:.3px}
+  .b-od{background:var(--pink);color:#fff}.b-today{background:var(--purple);color:#fff}
+  .b-soon{background:var(--lime);color:var(--ink)}.b-later{background:var(--purple-lt);color:var(--purple)}
+  .b-done{background:var(--ink);color:#fff}
+  .empty{padding:16px 20px;color:var(--muted);font-size:13px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;border-top:1px solid var(--line);background:var(--purple-xlt);border-radius:0 0 16px 16px}
+  .stats div{padding:14px 4px;border-right:1px solid var(--line)}
+  .stats div:last-child{border-right:none}
+  .stats b{display:block;font-size:24px;font-weight:800;color:var(--purple)}
+  .stats div:nth-child(2) b{color:var(--pink)}
+  .stats span{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1.2px}
+
+  /* ---------- modal ---------- */
+  .modal-bg{position:fixed;inset:0;background:rgba(21,19,30,.5);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+  .modal{background:#fff;width:100%;max-width:690px;border-radius:16px;overflow:hidden;max-height:92vh;display:flex;flex-direction:column}
+  .modal h2{margin:0;padding:16px 22px;font-size:19px;font-weight:800;background:var(--purple);color:#fff;border-bottom:5px solid var(--lime);display:flex;justify-content:space-between;align-items:center}
+  .modal .x{cursor:pointer;font-size:24px;line-height:1;opacity:.85}
+  .form{padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;overflow:auto}
+  .form label{font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#4b475a;display:block;margin-bottom:5px}
+  .form .full{grid-column:1/-1}
+  .form input,.form select,.form textarea{width:100%;font-size:14px}
+  .actions{padding:14px 22px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;background:var(--purple-xlt)}
+  .actions .sp{flex:1}
+  .atts{grid-column:1/-1}
+  .attrow{display:grid;grid-template-columns:1fr 135px 38px;gap:6px;margin-bottom:6px}
+  .attrow button{border:1px solid #cfcadf;background:#fff;border-radius:8px;cursor:pointer;color:var(--pink);font-size:18px}
+  .quick{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+  .quick span{font-size:12px;font-weight:600;border:1px dashed #b7b0d4;border-radius:14px;padding:3px 10px;cursor:pointer;color:var(--purple)}
+  .quick span:hover{background:var(--purple-lt);border-style:solid}
+  .quick span.all{background:var(--purple);border:1px solid var(--purple);color:#fff}
+  .quick span.all:hover{background:var(--purple-dk)}
+  .pchip{display:inline-block;font-size:11px;font-weight:700;border:1px solid var(--purple);color:var(--purple);border-radius:6px;padding:2px 8px;margin:5px 4px 0 0;cursor:pointer;background:#fff}
+  .pchip:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+  .pchip::before{content:"\2713  "}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 20px;border-radius:10px;display:none;z-index:60;font-size:13px;font-weight:600;border-left:5px solid var(--lime)}
+  .sync{position:fixed;right:22px;bottom:22px;z-index:65;display:none;align-items:center;gap:9px;background:#fff;color:var(--purple);border:1px solid var(--line);border-radius:22px;padding:8px 15px;font-size:13px;font-weight:700;box-shadow:0 6px 20px rgba(60,40,140,.15)}
+  .sync.show{display:flex}
+  .spin{width:14px;height:14px;border:2px solid var(--purple-lt);border-top-color:var(--purple);border-radius:50%;animation:rot .7s linear infinite}
+  @keyframes rot{to{transform:rotate(360deg)}}
+  .loading{position:fixed;inset:0;background:rgba(246,244,252,.7);display:flex;align-items:center;justify-content:center;z-index:70;font-weight:700;color:var(--purple)}
+  @media(max-width:760px){header{flex-direction:column;align-items:flex-start;padding:14px 18px}.brand h1{font-size:22px}.vdiv{display:none}.wrap{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="logo" viewBox="4 6 124 68" role="img" aria-label="Hann Resorts">
+      <g fill="#fff">
+        <rect x="8" y="18" width="6" height="37"/>
+        <rect x="21" y="11" width="6" height="16"/>
+        <rect x="21" y="35" width="6" height="35"/>
+        <rect x="34" y="18" width="6" height="37"/>
+      </g>
+      <text x="56" y="40" fill="#fff" font-family="Roboto,Arial,sans-serif" font-weight="500" font-size="21" letter-spacing="3.5">HANN</text>
+      <text x="56" y="61" fill="#fff" fill-opacity=".85" font-family="Roboto,Arial,sans-serif" font-weight="300" font-size="14" letter-spacing="1">RESORTS</text>
+    </svg>
+    <div class="vdiv"></div>
+    <div><h1 id="appTitle">TFMRC Events &amp; Reminders</h1><small>Treasury and Financial Management Reporting and Compliance</small></div>
+  </div>
+  <div class="hright">
+    <div class="asof">Data as of<b id="asof">—</b></div>
+    <button class="hbtn" onclick="exportXlsx()" title="Download the Monitoring sheet as an Excel file"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export</button>
+    <button class="hbtn" onclick="openEmp()" title="Add or update employees"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6-.3 4.8 1.2 5.5 4.4"/></svg>Employees</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="card filters">
+    <div class="fg"><label>Month</label><select id="selMonth" onchange="onPick()"></select></div>
+    <div class="fg"><label>Year</label><select id="selYear" onchange="onPick()"></select></div>
+    <div class="fg"><label>Type</label><select id="selType" onchange="render()"><option value="">All types</option></select></div>
+    <div class="fg"><label>Status</label><select id="selStatus" onchange="render()">
+      <option value="">All status</option><option>Pending</option><option>Done</option><option>Cancelled</option></select></div>
+    <div class="fg"><label>Attendee</label><select id="selWho" onchange="render()"><option value="">All attendees</option></select></div>
+    <span class="sp"></span>
+    <div class="navs">
+    <div class="seg">
+      <button id="vCal" class="on" onclick="setView('cal')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendar</button>
+      <button id="vList" onclick="setView('list')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>List</button>
+    </div>
+    <button class="btn" onclick="shiftMonth(-1)">&lsaquo; Prev</button>
+    <button class="btn" onclick="goToday()">Today</button>
+    <button class="btn" onclick="shiftMonth(1)">Next &rsaquo;</button>
+    </div>
+  </div>
+
+  <div class="alert" id="alert"></div>
+
+  <div class="layout">
+    <div class="main">
+    <div class="card cal">
+      <div class="calhead">
+        <h2 id="monthTitle"></h2>
+        <button class="btn primary sm" onclick="refresh()">&#8635; Refresh</button>
+        <button class="btn outline sm" onclick="openForm()">+ Add Event</button>
+      </div>
+      <div class="dow"><div class="we">SUN</div><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div class="we">SAT</div></div>
+      <div class="grid" id="grid"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+
+    <div class="card listcard" id="listCard">
+      <div class="calhead">
+        <h2><span id="listTitle"></span><span class="listinfo" id="listInfo"></span></h2>
+        <button class="btn primary sm" onclick="refresh()">&#8635; Refresh</button>
+        <button class="btn outline sm" onclick="openForm()">+ Add Event</button>
+      </div>
+      <div class="tblwrap">
+        <table class="mon">
+          <thead><tr><th>HR Training</th><th>Type</th><th>Location</th><th>Schedule</th><th>From</th><th>To</th><th>Attendees</th><th>Status</th><th>Link</th><th></th></tr></thead>
+          <tbody id="listBody"></tbody>
+        </table>
+      </div>
+    </div>
+    </div>
+    <div class="side">
+      <div class="card panel">
+        <h3>Summary <small id="statTitle"></small></h3>
+        <div class="stats">
+          <div><b id="stTotal">0</b><span>Total</span></div>
+          <div><b id="stPending">0</b><span>Pending</span></div>
+          <div><b id="stDone">0</b><span>Done</span></div>
+        </div>
+      </div>
+      <div class="card panel">
+        <h3>Needs Attention</h3>
+        <div class="body" id="attn"></div>
+      </div>
+      <div class="card panel">
+        <h3>Coming Up <small>next 30 days</small></h3>
+        <div class="body" id="upcoming"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add / Edit modal -->
+<div class="modal-bg" id="modalBg" onclick="if(event.target===this)closeForm()">
+  <div class="modal">
+    <h2><span id="formTitle">Add Event</span><span class="x" onclick="closeForm()">&times;</span></h2>
+    <div class="form">
+      <input type="hidden" id="fId">
+      <div class="full"><label>HR Training / Title *</label><input id="fTitle" maxlength="200" placeholder="e.g. Heart of Hann III: Problem Resolution"></div>
+      <div><label>Type *</label>
+        <div class="addable" id="typesBox">
+          <select id="fType"></select>
+          <input placeholder="New type…" maxlength="100" style="display:none" onkeydown="addKey(event,'types')">
+          <button type="button" class="plus add" title="Add a new type" onclick="addMode('types',true)">+</button>
+          <button type="button" class="plus ok" title="Save" style="display:none" onclick="confirmAdd('types')">&#10003;</button>
+          <button type="button" class="plus no" title="Cancel" style="display:none" onclick="addMode('types',false)">&times;</button>
+        </div></div>
+      <div><label>Location</label>
+        <div class="addable" id="locsBox">
+          <select id="fLoc"></select>
+          <input placeholder="New location…" maxlength="100" style="display:none" onkeydown="addKey(event,'locs')">
+          <button type="button" class="plus add" title="Add a new location" onclick="addMode('locs',true)">+</button>
+          <button type="button" class="plus ok" title="Save" style="display:none" onclick="confirmAdd('locs')">&#10003;</button>
+          <button type="button" class="plus no" title="Cancel" style="display:none" onclick="addMode('locs',false)">&times;</button>
+        </div></div>
+      <div class="full"><label>Schedule *</label><input type="date" id="fDate"></div>
+      <div><label>From</label><input type="time" id="fFrom"></div>
+      <div><label>To</label><input type="time" id="fTo"></div>
+      <div class="full"><label>Link <span class="opt">— optional (MS Forms, Teams meeting, etc.)</span></label>
+        <input id="fLink" type="url" placeholder="Paste the link here — leave blank if not applicable" oninput="linkHint()">
+        <div class="linkhint" id="fLinkHint"></div></div>
+      <div class="atts">
+        <label>Attendees &amp; Status *</label>
+        <div id="attList"></div>
+        <div class="quick" id="quickAdd"></div>
+        <button class="btn" type="button" onclick="addAtt('', 'Pending')">+ Add attendee</button>
+      </div>
+    </div>
+    <datalist id="empList"></datalist>
+    <div class="actions">
+      <button class="btn danger" id="btnDelete" onclick="delEvent()">Delete</button>
+      <span class="sp"></span>
+      <button class="btn" onclick="closeForm()">Cancel</button>
+      <button class="btn outline" id="btnRemind" onclick="remindNow()" title="Email the Pending attendees now">&#9993; Send reminder now</button>
+      <button class="btn done" id="btnDone" onclick="markDoneFromForm()">&#10003; Tag all as Done</button>
+      <button class="btn primary" onclick="save()">Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- Employees manager -->
+<div class="modal-bg" id="empBg" onclick="if(event.target===this)closeEmp()">
+  <div class="modal" style="max-width:780px">
+    <h2><span>Employees <small id="empCount" style="font-size:13px;font-weight:500;opacity:.85"></small></span><span class="x" onclick="closeEmp()">&times;</span></h2>
+    <div class="empbody">
+      <div class="emphead">
+        <input id="empSearch" placeholder="Search name or email…" oninput="renderEmp()">
+        <button class="btn primary sm" onclick="newEmpRow()">+ Add Employee</button>
+      </div>
+      <table class="emptbl">
+        <thead><tr><th>Name</th><th style="width:150px">Status</th><th>Email</th><th></th></tr></thead>
+        <tbody id="empBody"></tbody>
+      </table>
+      <div class="emphint">Only <b>Active</b> employees appear in the attendee suggestions and the Attendee filter. Resigned / Inactive employees keep their history in the calendar and list.</div>
+    </div>
+  </div>
+</div>
+
+<div class="dlg-bg" id="dlgBg" onclick="if(event.target===this && _dlgDone) _dlgDone(false)">
+  <div class="dlg" id="dlg" role="dialog" aria-modal="true">
+    <div class="dlg-top"></div>
+    <div class="dlg-body"><div class="dlg-icon" id="dlgIcon"></div><div><h4 id="dlgTitle"></h4><p id="dlgMsg"></p></div></div>
+    <div class="dlg-actions" id="dlgActions"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="sync" id="sync"><span class="spin"></span>Saving…</div>
+<div class="loading" id="loading">Loading…</div>
+
+<script>
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const PALETTE = ['#5c4ab6','#d9578f','#15131e','#7a9a1e','#2d7fb8','#a34ab6'];
+const TYPE_COLOR = {'Training/Seminar':'#5c4ab6','Survey':'#d9578f','Bulletin':'#15131e'};
+let S = {view:'cal', names:[], events:[], employees:[], settings:{daysBefore:3, types:[]}, today:'', user:'', userName:'', year:0, month:0};
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const js = s => esc(JSON.stringify(String(s)));       // safe string literal inside onclick="..."
+const pad = n => ('0'+n).slice(-2);
+const ymd = (y,m,d) => y+'-'+pad(m+1)+'-'+pad(d);
+const diff = (a,b) => { const p=a.split('-').map(Number), q=b.split('-').map(Number);
+  return Math.round((Date.UTC(q[0],q[1]-1,q[2])-Date.UTC(p[0],p[1]-1,p[2]))/864e5); };
+const pretty = s => { if(!s) return ''; const p=s.split('-').map(Number);
+  return new Date(p[0],p[1]-1,p[2]).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'}); };
+const t12 = t => { const m=String(t||'').match(/^(\d{2}):(\d{2})$/); if(!m) return t||''; let h=+m[1];
+  const ap=h>=12?'PM':'AM'; h=h%12||12; return h+':'+m[2]+' '+ap; };
+const trange = e => e.from ? t12(e.from)+(e.to?' – '+t12(e.to):'') : '';
+const color = t => TYPE_COLOR[t] || PALETTE[(S.settings.types.indexOf(t)+3) % PALETTE.length] || '#777';
+
+/* ---------- links ---------- */
+const LINK_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+/** Returns a safe http(s) URL (adds https:// if missing) or '' if not a web address. */
+function safeUrl(u){
+  u=String(u||'').trim(); if(!u) return '';
+  if(!/^https?:\/\//i.test(u)) u='https://'+u;
+  return /^https?:\/\/[^\s.]+\.[^\s]+$/i.test(u) ? u : '';
+}
+/** Friendly label based on where the link goes. */
+function linkLabel(u){
+  u=String(u||'').toLowerCase();
+  if(/forms\.office\.com|forms\.cloud\.microsoft|forms\.microsoft\.com|forms\.gle|docs\.google\.com\/forms/.test(u)) return 'Open Form';
+  if(/teams\.microsoft\.com|teams\.cloud\.microsoft|teams\.live\.com/.test(u)) return 'Join Teams Meeting';
+  if(/zoom\.us/.test(u)) return 'Join Zoom Meeting';
+  if(/meet\.google\.com/.test(u)) return 'Join Google Meet';
+  if(/sharepoint\.com|onedrive|drive\.google\.com|docs\.google\.com/.test(u)) return 'Open Document';
+  return 'Open Link';
+}
+function linkHtml(u){
+  const s=safeUrl(u); if(!s) return '';
+  return `<a class="lnk" href="${esc(s)}" target="_blank" rel="noopener noreferrer" title="${esc(s)}" onclick="event.stopPropagation()">${esc(linkLabel(s))}${LINK_ICON}</a>`;
+}
+function linkHint(){
+  const v=$('fLink').value.trim(), s=safeUrl(v);
+  $('fLinkHint').innerHTML = !v ? '' : s
+    ? `Will show as ${linkHtml(s)}`
+    : '<span style="color:var(--pink)">This doesn\'t look like a web address yet.</span>';
+}
+
+/* ---------- custom dialogs (no browser pop-ups) ---------- */
+const ICONS={
+  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
+  danger:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg>',
+  success:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 10"/></svg>',
+  warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg>',
+  error:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.2-6.5 8-6.5s7 2 8 6.5"/></svg>'
+};
+let _dlgDone=null;
+/** dialog({title, message (HTML — escape user text), kind, icon, buttons:[{label,value,cls}]}) → Promise<value> */
+function dialog(o){
+  return new Promise(res=>{
+    const kind=o.kind||'info';
+    $('dlg').className='dlg '+kind;
+    $('dlgIcon').innerHTML=ICONS[o.icon||kind]||ICONS.info;
+    $('dlgTitle').textContent=o.title||'';
+    $('dlgMsg').innerHTML=o.message||'';
+    const btns=o.buttons||[{label:'OK',value:true,cls:'primary'}];
+    $('dlgActions').innerHTML=btns.map((b,i)=>`<button class="btn ${b.cls||''}" data-i="${i}">${esc(b.label)}</button>`).join('');
+    _dlgDone=v=>{ $('dlgBg').classList.remove('show'); _dlgDone=null; res(v); };
+    $('dlgActions').querySelectorAll('button').forEach(b=>b.onclick=()=>_dlgDone(btns[+b.dataset.i].value));
+    $('dlgBg').classList.add('show');
+    const main=$('dlgActions').querySelector('button:last-child'); if(main) setTimeout(()=>main.focus(),30);
+  });
+}
+function notify(title,message,kind,icon){ return dialog({title,message,kind:kind||'warn',icon,buttons:[{label:'OK',value:true,cls:'primary'}]}); }
+function ask(title,message,okLabel,kind){
+  return dialog({title,message,kind:kind||'info',buttons:[{label:'Cancel',value:false},
+    {label:okLabel||'Confirm',value:true,cls:kind==='danger'?'pink':(kind==='success'?'done':'primary')}]});
+}
+
+function busy(on,msg){ $('loading').textContent = msg || 'Loading…'; $('loading').style.display = on ? 'flex' : 'none'; }
+function toast(msg){ const t=$('toast'); t.textContent=msg; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none',2600); }
+/* ---------- server (Apps Script Bridge) + live copy (Firebase) ----------
+   The Google Sheet stays the master copy: saving, reminders, emails and Export still run in Apps Script.
+   Firebase keeps a copy of the portal data, so the page opens instantly and changes appear live.
+   Employee e-mail addresses are NOT kept in the copy (they are fetched only when the Employees window opens). */
+const CFG = window.TFMRC_CONFIG || {};
+function bridgeP(fn, args){
+  const url = String(CFG.bridgeUrl || '');
+  if(!/^https:\/\/script\.google\.com\//.test(url)) return Promise.reject(new Error('The Apps Script link (bridgeUrl) is not set in config.js yet.'));
+  return fetch(url, {method:'POST', body: JSON.stringify({key: CFG.bridgeKey || '', fn, args: args || []})})
+    .catch(()=>{ throw new Error('Could not reach the Apps Script helper. Check your internet connection, and that it is deployed with "Who has access: Anyone".'); })
+    .then(r=>r.json().catch(()=>{ throw new Error('The Apps Script helper did not answer properly. Re-check its deployment (Execute as: Me · Who has access: Anyone).'); }))
+    .then(j=>{ if(!j || !j.ok) throw new Error((j && j.error) || 'Apps Script error.'); return j.result; });
+}
+function whenFB(){
+  if(window.FB) return Promise.resolve(window.FB);
+  if(window.FB_ERROR) return Promise.reject(new Error(window.FB_ERROR));
+  return new Promise((res,rej)=>{
+    const t=setTimeout(()=>rej(new Error('Could not load Firebase. Check your internet connection, then reload the page.')),25000);
+    window.addEventListener('fb-ready',()=>{ clearTimeout(t); window.FB ? res(window.FB) : rej(new Error(window.FB_ERROR||'Firebase did not start.')); },{once:true});
+  });
+}
+function todayMnl(){ const d=new Date(Date.now()+8*36e5); return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')+'-'+String(d.getUTCDate()).padStart(2,'0'); }
+// what goes into the live copy: everything except e-mail addresses
+function copyOf(d){
+  return JSON.stringify({ events: d.events, settings: d.settings,
+    employees: (d.employees||[]).map(e=>({row:e.row, name:e.name, status:e.status, active:e.active, email:'', hasEmail:!!e.email})) });
+}
+const FS = { json: null, started: false };
+function pushFS(d){
+  if(!d || !d.events) return;
+  const json = copyOf(d);
+  if(json === FS.json) return;
+  FS.json = json;
+  whenFB().then(F=>F.setDoc(F.doc(F.db,'ev_data','main'), { json, syncedAt: new Date().toISOString() }))
+    .catch(e=>console.warn('Live copy not updated:', e && e.message || e));
+}
+// live updates: someone else saved (or the sheet was re-read) → redraw
+function listenFS(onFirst){
+  whenFB().then(F=>{
+    let first = true;
+    F.onSnapshot(F.doc(F.db,'ev_data','main'), s=>{
+      const json = s.exists() ? s.data().json : null;
+      if(first){ first=false; onFirst(json); return; }
+      if(!json || json === FS.json) return;
+      if(_pending || $('empBg').style.display==='flex' || $('modalBg').style.display==='flex') return;   // don't disturb an open window
+      FS.json = json;
+      load(Object.assign(JSON.parse(json), { today: todayMnl() })); render();
+    }, e=>{ if(first){ first=false; onFirst(null); } });
+  }).catch(()=>onFirst(null));
+}
+function call(fn, ...args){
+  if($('loading').style.display!=='flex') busy(true);
+  return bridgeP(fn, args)
+    .then(d=>{ busy(false); if(d && d.events) pushFS(d); return d; })
+    .catch(e=>{ busy(false); notify('Something went wrong',esc(e.message||e),'danger','error'); throw e; });
+}
+
+/* ---------- status helpers ---------- */
+function atts(e){ const w=$('selWho').value; return w ? e.attendees.filter(a=>a.who===w) : e.attendees; }
+function evStatus(list){
+  if(!list.length) return 'Pending';
+  if(list.every(a=>a.status==='Cancelled')) return 'Cancelled';
+  return list.every(a=>a.status!=='Pending') ? 'Done' : 'Pending';
+}
+function info(e, list){
+  list = list || atts(e);
+  const st = evStatus(list);
+  if(st==='Done') return {st, cls:'b-done', txt:'Done', attn:false};
+  if(st==='Cancelled') return {st, cls:'b-later', txt:'Cancelled', attn:false};
+  const d = diff(S.today, e.date);
+  if(d<0) return {st, cls:'b-od', txt:'Overdue', attn:true, d};
+  if(d===0) return {st, cls:'b-today', txt:'Today', attn:true, d};
+  if(d<=S.settings.daysBefore) return {st, cls:'b-soon', txt:d===1?'Tomorrow':'In '+d+' days', attn:true, d};
+  return {st, cls:'b-later', txt:'In '+d+' days', attn:false, d};
+}
+
+/* ---------- init ---------- */
+// The first screen comes from the live copy in Firebase (instant). Then the Google Sheet is checked
+// quietly in the background, so edits made directly in the sheet show up too.
+function init(){
+  $('selMonth').innerHTML = MONTHS.map((m,i)=>`<option value="${i}">${m}</option>`).join('');
+  listenFS(json=>{
+    if(!json){ call('getPortalData').then(start); return; }      // first time: read the sheet
+    FS.json = json;
+    start(Object.assign(JSON.parse(json), { today: todayMnl() }));
+    bridgeP('getPortalData', []).then(d=>{
+      const changed = copyOf(d) !== FS.json;
+      pushFS(d);
+      if(changed && !_pending && $('modalBg').style.display!=='flex' && $('empBg').style.display!=='flex'){ load(d); render(); }
+    }).catch(()=>{});
+  });
+}
+function start(d){
+  load(d);
+  const t=S.today.split('-').map(Number); S.year=t[0]; S.month=t[1]-1;
+  $('appTitle').textContent = (S.settings.dept||'') + ' Events & Reminders';
+  render();
+  $('loading').style.display='none';
+}
+function load(d){
+  S = Object.assign(S, d);
+  $('asof').textContent = new Date().toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'});
+  const tSel = S.settings.types.map(x=>`<option>${esc(x)}</option>`).join('');
+  const keepT=$('selType').value, keepW=$('selWho').value, keepFT=$('fType').value, keepFL=$('fLoc').value;
+  $('selType').innerHTML = '<option value="">All types</option>'+tSel; $('selType').value=keepT;
+  $('fType').innerHTML = tSel; if(keepFT) $('fType').value=keepFT;
+  $('fLoc').innerHTML = '<option value="">— None —</option>'+(S.settings.locations||[]).map(x=>`<option>${esc(x)}</option>`).join('');
+  $('fLoc').value = keepFL;
+  // only employees tagged "Active" are suggested
+  let active = S.employees.filter(e=>e.active).map(e=>e.name).sort((a,b)=>a.localeCompare(b));
+  if(!active.length)   // fallback: no Employees list yet → suggest names already in the Monitoring sheet
+    active = [...new Set(S.events.flatMap(e=>e.attendees.map(a=>a.who)))].sort((a,b)=>a.localeCompare(b));
+  const isActive = n => active.some(a=>a.toLowerCase()===String(n).toLowerCase());
+  S.names = active;
+  // Attendee dropdown = Active employees only. Resigned/Inactive people are hidden here,
+  // but their past rows still show in the calendar and list under "All attendees".
+  $('selWho').innerHTML = '<option value="">All attendees</option>'+active.map(n=>`<option>${esc(n)}</option>`).join('');
+  $('selWho').value = isActive(keepW) ? keepW : '';
+  $('empList').innerHTML = active.map(n=>`<option value="${esc(n)}">`).join('');
+  $('legend').innerHTML = S.settings.types.map(x=>`<span style="--c:${color(x)}">${esc(x)}</span>`).join('') +
+    `<span style="--c:var(--lime)">Due within ${S.settings.daysBefore} days / overdue</span>`;
+  buildYears();
+}
+function buildYears(){
+  const ys=S.events.map(e=>+e.date.slice(0,4)), now=+S.today.slice(0,4);
+  const min=Math.min(now-2,...ys), max=Math.max(now+3,...ys,S.year||now);
+  let h=''; for(let y=min;y<=max;y++) h+=`<option>${y}</option>`;
+  $('selYear').innerHTML=h;
+}
+function setView(v){
+  S.view=v; $('vCal').classList.toggle('on',v==='cal'); $('vList').classList.toggle('on',v==='list'); render();
+}
+function refresh(quiet){ call('getPortalData',true).then(d=>{ load(d); render(); if($('empBg').style.display==='flex') renderEmp(); if(!quiet) toast('Data refreshed.'); }); }
+
+/* ---------- background save (instant on screen, saved to the sheet in the background) ---------- */
+let _queue=Promise.resolve(), _pending=0;
+function bg(fn,...args){
+  _pending++; $('sync').classList.add('show');
+  const job=()=>bridgeP(fn, args)
+    .then(d=>{ if(d&&d.events) pushFS(d); if(--_pending===0){ $('sync').classList.remove('show'); if(d&&d.events){ load(d); render(); } } })
+    .catch(e=>{ if(--_pending===0) $('sync').classList.remove('show');
+      notify('Could not save',esc(e.message||e)+'<br><br>The portal has reloaded the latest data from the sheet.','danger','error');
+      refresh(true); });
+  _queue=_queue.then(job);          // one save at a time, in the order you clicked
+  return _queue;
+}
+function onPick(){ S.month=+$('selMonth').value; S.year=+$('selYear').value; render(); }
+function shiftMonth(n){ S.month+=n; if(S.month<0){S.month=11;S.year--;} if(S.month>11){S.month=0;S.year++;} buildYears(); render(); }
+function goToday(){ const t=S.today.split('-').map(Number); S.year=t[0]; S.month=t[1]-1; render(); }
+
+function visible(){
+  const ft=$('selType').value, fs=$('selStatus').value, fw=$('selWho').value;
+  return S.events.filter(e=>{
+    if(ft && e.type!==ft) return false;
+    const list=atts(e); if(fw && !list.length) return false;
+    return !fs || evStatus(list)===fs;
+  });
+}
+
+/* ---------- render ---------- */
+function render(){
+  $('selMonth').value=S.month; $('selYear').value=S.year;
+  $('monthTitle').textContent = MONTHS[S.month]+' '+S.year;
+  document.querySelector('.cal').style.display = S.view==='list' ? 'none' : '';
+  $('listCard').style.display = S.view==='list' ? 'block' : 'none';
+  if(S.view==='list') renderList();
+  const evs=visible();
+  const byDate={}; evs.forEach(e=>(byDate[e.date]=byDate[e.date]||[]).push(e));
+  const start=new Date(S.year,S.month,1).getDay(), dim=new Date(S.year,S.month+1,0).getDate();
+  const cells=Math.ceil((start+dim)/7)*7;
+  let h='';
+  for(let i=0;i<cells;i++){
+    const dt=new Date(S.year,S.month,1-start+i);
+    const key=ymd(dt.getFullYear(),dt.getMonth(),dt.getDate());
+    const out=dt.getMonth()!==S.month;
+    const list=(byDate[key]||[]).slice().sort((a,b)=>(a.from||'').localeCompare(b.from||'')||a.title.localeCompare(b.title));
+    const we=dt.getDay()===0||dt.getDay()===6;
+    const past=key<S.today;     // past dates: clicking the empty day does nothing
+    h+=`<div class="cell${out?' out':''}${we?' we':''}${key===S.today?' today':''}${past?' past':''}"${past?'':` onclick="openForm(null,'${key}')"`}>
+      <span class="dn">${dt.getDate()}</span>
+      ${list.slice(0,4).map(e=>{ const al=atts(e), f=info(e,al);
+        const c=f.st==='Done'?' done':f.st==='Cancelled'?' cancel':'';
+        const tip=e.type+': '+e.title+(e.from?' · '+trange(e):'')+(e.link?'\n'+linkLabel(e.link)+' available':'')+'\n'+al.map(a=>a.who+' – '+a.status).join('\n');
+        return `<span class="ev${c}${f.attn?' due':''}" style="background:${color(e.type)}" title="${esc(tip)}"
+          onclick="event.stopPropagation();openForm(${js(e.id)})">${f.attn?'<span class="dot"></span>':''}${esc(e.title)}${al.length>1?' ('+al.length+')':''}${e.link?LINK_ICON.replace('<svg','<svg class="li"'):''}</span>`;
+      }).join('')}
+      ${list.length>4?`<div class="more">+${list.length-4} more</div>`:''}
+    </div>`;
+  }
+  $('grid').innerHTML=h;
+
+  const mk=S.year+'-'+pad(S.month+1);
+  const inMonth=evs.filter(e=>e.date.slice(0,7)===mk).map(e=>evStatus(atts(e))).filter(s=>s!=='Cancelled');
+  $('statTitle').textContent=MONTHS[S.month]+' '+S.year;
+  $('stTotal').textContent=inMonth.length;
+  $('stPending').textContent=inMonth.filter(s=>s==='Pending').length;
+  $('stDone').textContent=inMonth.filter(s=>s==='Done').length;
+
+  const ft=$('selType').value;
+  const pend=S.events.filter(e=>(!ft||e.type===ft) && atts(e).some(a=>a.status==='Pending'));
+  const attn=pend.filter(e=>info(e).attn);
+  attn.sort((a,b)=>{ const da=diff(S.today,a.date), db=diff(S.today,b.date);
+    return (da<0)-(db<0) || (da<0 ? db-da : da-db); });     // upcoming first, then overdue (latest first)
+  const up=pend.filter(e=>{const f=info(e); return !f.attn && f.d<=30;}).sort((a,b)=>a.date.localeCompare(b.date));
+  $('attn').innerHTML = attn.length ? attn.map(item).join('') : `<div class="empty">Nothing due in the next ${S.settings.daysBefore} days. 👍</div>`;
+  $('upcoming').innerHTML = up.length ? up.map(item).join('') : '<div class="empty">No other pending items in the next 30 days.</div>';
+
+  const al=$('alert');
+  const soon=attn.filter(e=>diff(S.today,e.date)>=0), od=attn.length-soon.length;
+  if(attn.length){
+    al.innerHTML=`<b>${attn.length} item(s) need attention</b> — ${soon.length} due within ${S.settings.daysBefore} days${od?`, ${od} past date but not yet tagged Done`:''}.
+      Pending items are emailed daily at 8:00 AM from 3 days before, plus 1 hour before start on the day.
+      <div class="chips">${soon.concat(attn.filter(e=>diff(S.today,e.date)<0).slice(0,8)).map(e=>{const f=info(e);
+        return `<span class="chip${f.txt==='Overdue'?' od':''}" onclick="openForm(${js(e.id)})">${esc(f.txt)} · ${esc(e.title)}</span>`;}).join('')}</div>`;
+    al.style.display='block';
+  } else al.style.display='none';
+}
+function renderList(){
+  const ft=$('selType').value, fs=$('selStatus').value, mk=S.year+'-'+pad(S.month+1);
+  const rows=[];
+  S.events.forEach(e=>{
+    if(ft && e.type!==ft) return;
+    if(e.date.slice(0,7)!==mk) return;
+    atts(e).forEach(a=>{ if(!fs || a.status===fs) rows.push({e,a}); });
+  });
+  rows.sort((x,y)=>x.e.date.localeCompare(y.e.date)||(x.e.from||'').localeCompare(y.e.from||'')||
+    x.e.title.localeCompare(y.e.title)||x.a.who.localeCompare(y.a.who));
+  $('listTitle').textContent = MONTHS[S.month]+' '+S.year;
+  $('listInfo').textContent = '· '+rows.length+' entr'+(rows.length===1?'y':'ies');
+  const mdy = d => { const p=d.split('-').map(Number); return p[1]+'/'+p[2]+'/'+p[0]; };
+  $('listBody').innerHTML = rows.length ? rows.map(({e,a})=>{
+    let cls=a.status, txt=a.status;
+    if(a.status==='Pending'){ const d=diff(S.today,e.date);
+      if(d<0){cls='Overdue';txt='Pending · Overdue';}
+      else if(d<=S.settings.daysBefore){cls='Due';txt='Pending · '+(d===0?'Today':d===1?'Tomorrow':'In '+d+' days');} }
+    return `<tr class="${e.date===S.today?'today':''}" onclick="openForm(${js(e.id)})">
+      <td class="ttl">${esc(e.title)}</td>
+      <td class="nw"><span class="tdot" style="background:${color(e.type)}"></span>${esc(e.type)}</td>
+      <td>${esc(e.loc)}</td>
+      <td class="nw">${mdy(e.date)}</td>
+      <td class="nw">${esc(e.from)}</td>
+      <td class="nw">${esc(e.to)}</td>
+      <td class="nw">${esc(a.who)}</td>
+      <td><span class="sbadge s-${cls}">${esc(txt)}</span></td>
+      <td>${linkHtml(e.link)}</td>
+      <td>${a.status==='Pending'?`<button class="rowbtn" onclick="event.stopPropagation();rowDone(${a.row},${js(a.sig)},${js(a.who)},${js(e.title)})">&#10003; Done</button>`:''}</td>
+    </tr>`;}).join('') : '<tr><td colspan="10" class="empty">No entries for this month.</td></tr>';
+}
+function item(e){
+  const f=info(e), pendAtt=atts(e).filter(a=>a.status==='Pending');
+  return `<div class="item"><div class="bar" style="background:${color(e.type)}"></div>
+    <div class="info" onclick="openForm(${js(e.id)})">
+      <div class="ttl" title="${esc(e.title)}">${esc(e.title)}</div>
+      <div class="meta">${esc(e.type)} · ${pretty(e.date)}${e.from?' · '+trange(e):''}${e.loc?' · '+esc(e.loc):''}</div>
+      <div>${pendAtt.map(a=>`<span class="pchip" title="Tag ${esc(a.who)} as Done"
+        onclick="event.stopPropagation();rowDone(${a.row},${js(a.sig)},${js(a.who)},${js(e.title)})">${esc(a.who)}</span>`).join('')}</div>
+      ${e.link?`<div>${linkHtml(e.link)}</div>`:''}
+    </div><span class="badge ${f.cls}">${esc(f.txt)}</span></div>`;
+}
+
+/* ---------- form ---------- */
+function openForm(id, date){
+  const e = id ? S.events.find(x=>x.id===id) : null;
+  $('formTitle').textContent = e ? 'Edit Event' : 'Add Event';
+  $('fId').value = e?e.id:'';
+  $('fTitle').value = e?e.title:'';
+  addMode('types',false); addMode('locs',false);
+  $('fType').value = e?e.type:(S.settings.types[0]||'');
+  $('fLoc').value = e?e.loc:'';
+  $('fDate').value = e?e.date:(date||S.today);
+  $('fFrom').value = e?e.from:'13:00';
+  $('fTo').value = e?e.to:'16:00';
+  $('fLink').value = e?(e.link||''):''; linkHint();
+  $('attList').innerHTML='';
+  if(e) e.attendees.forEach(a=>addAtt(a.who,a.status));
+  else addAtt($('selWho').value || S.userName || '', 'Pending');
+  $('btnDelete').style.display = e?'':'none';
+  $('btnRemind').style.display = e && e.attendees.some(a=>a.status==='Pending') ? '' : 'none';
+  $('btnDone').style.display = e && evStatus(e.attendees)==='Pending' ? '' : 'none';
+  $('modalBg').style.display='flex';
+  setTimeout(()=>$('fTitle').focus(),50);
+}
+function addAtt(who, status){
+  const d=document.createElement('div'); d.className='attrow';
+  d.innerHTML=`<input list="empList" placeholder="Name" value="${esc(who)}" oninput="refreshQuick()">
+    <select>${['Pending','Done','Cancelled'].map(s=>`<option${s===status?' selected':''}>${s}</option>`).join('')}</select>
+    <button type="button" title="Remove" onclick="this.parentNode.remove();refreshQuick()">&times;</button>`;
+  $('attList').appendChild(d); refreshQuick();
+  if(!who) d.querySelector('input').focus();
+}
+function refreshQuick(){
+  const have=new Set([...$('attList').querySelectorAll('input')].map(i=>i.value.trim().toLowerCase()));
+  const left=S.names.filter(n=>!have.has(n.toLowerCase()));
+  $('quickAdd').innerHTML = left.length
+    ? (left.length>1 ? `<span class="all" onclick="quickAddAll()" title="Add all ${left.length} remaining active employees">+ All (${left.length})</span>` : '') +
+      left.map(n=>`<span onclick="quickAdd(${js(n)})">+ ${esc(n)}</span>`).join('')
+    : (S.names.length ? '' : '<em style="font-size:12px;color:var(--pink)">No active employees found — add names in the Employees sheet with Status = Active, then click Refresh.</em>');
+}
+function quickAdd(n){
+  const blank=[...$('attList').querySelectorAll('input')].find(i=>!i.value.trim());
+  if(blank){ blank.value=n; refreshQuick(); } else addAtt(n,'Pending');
+}
+function quickAddAll(){
+  const have=new Set([...$('attList').querySelectorAll('input')].map(i=>i.value.trim().toLowerCase()));
+  const left=S.names.filter(n=>!have.has(n.toLowerCase()));
+  left.forEach(n=>{
+    const blank=[...$('attList').querySelectorAll('input')].find(i=>!i.value.trim());
+    if(blank) blank.value=n; else addAtt(n,'Pending');
+  });
+  refreshQuick();
+  toast('Added '+left.length+' active employee'+(left.length===1?'':'s')+'.');
+}
+/* ---------- + new Type / Location ---------- */
+function addMode(kind,on){
+  const box=$(kind+'Box');
+  box.querySelector('select').style.display = on?'none':'';
+  box.querySelector('.add').style.display = on?'none':'';
+  box.querySelector('input').style.display = on?'':'none';
+  box.querySelector('.ok').style.display = on?'':'none';
+  box.querySelector('.no').style.display = on?'':'none';
+  if(on){ const i=box.querySelector('input'); i.value=''; i.focus(); }
+}
+function addKey(ev,kind){
+  if(ev.key==='Enter'){ ev.preventDefault(); confirmAdd(kind); }
+  if(ev.key==='Escape'){ ev.preventDefault(); ev.stopPropagation(); addMode(kind,false); }
+}
+function confirmAdd(kind){
+  const box=$(kind+'Box'), v=box.querySelector('input').value.trim(), sel=box.querySelector('select');
+  if(!v) return addMode(kind,false);
+  const list = kind==='types' ? S.settings.types : (S.settings.locations||[]);
+  const hit = list.find(x=>x.toLowerCase()===v.toLowerCase());
+  if(hit){ sel.value=hit; addMode(kind,false); toast('"'+hit+'" is already in the list — selected.'); return; }
+  call('addListItem',kind,v).then(d=>{
+    load(d); sel.value=v; addMode(kind,false); render();
+    toast('Added "'+v+'" to '+(kind==='types'?'Types':'Locations')+'.');
+  });
+}
+function closeForm(){ $('modalBg').style.display='none'; }
+function formData(){
+  return {id:$('fId').value, title:$('fTitle').value.trim(), type:$('fType').value, loc:$('fLoc').value.trim(),
+    date:$('fDate').value, from:$('fFrom').value, to:$('fTo').value, link:$('fLink').value.trim(),
+    attendees:[...$('attList').querySelectorAll('.attrow')].map(r=>({who:r.querySelector('input').value.trim(), status:r.querySelector('select').value})).filter(a=>a.who)};
+}
+function apply(d,msg){ load(d); closeForm(); render(); toast(msg); }
+function save(){
+  const f=formData();
+  if(!f.title) return notify('Title needed','Please enter the <b>HR Training / Title</b>.');
+  if(!f.date) return notify('Date needed','Please pick the <b>Schedule</b> date.');
+  if(!f.attendees.length) return notify('No attendees','Please add at least <b>one attendee</b>.');
+  if(f.link && !safeUrl(f.link)) return notify('Check the link','<b>'+esc(f.link)+'</b> does not look like a web address. Paste the full link, or leave it blank.');
+  if(f.from && f.to && f.to<f.from) return notify('Check the time','The <b>To</b> time is earlier than the <b>From</b> time.');
+  busy(true,'Saving…');
+  call('saveEvent',f).then(d=>{ const p=f.date.split('-').map(Number); S.year=p[0]; S.month=p[1]-1;
+    apply(d, f.id?'Event updated.':'Event added.'); });
+}
+function markDoneFromForm(){
+  const id=$('fId').value; if(!id) return;
+  const ev=S.events.find(x=>x.id===id);
+  ask('Tag all as Done?','All attendees of <b>'+esc(ev?ev.title:'this event')+'</b> will be tagged <b>Done</b> and their reminders will stop.','Tag all as Done','success')
+    .then(ok=>{ if(!ok) return;
+      if(ev) ev.attendees.forEach(a=>{ if(a.status!=='Cancelled') a.status='Done'; });
+      closeForm(); render(); toast('Tagged as Done. Reminders stopped.');
+      bg('setEventDone',id);
+    });
+}
+/* ---------- export ---------- */
+function exportXlsx(){
+  busy(true,'Preparing Excel file…');
+  bridgeP('exportMonitoringXlsx', [])
+    .then(r=>{
+      busy(false);
+      const bin=atob(r.data), arr=new Uint8Array(bin.length);
+      for(let i=0;i<bin.length;i++) arr[i]=bin.charCodeAt(i);
+      const blob=new Blob([arr],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+      const a=document.createElement('a');
+      a.href=URL.createObjectURL(blob); a.download=r.name; a.style.display='none';
+      document.body.appendChild(a); a.click();
+      setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+      toast('Downloaded: '+r.name);
+    })
+    .catch(e=>{ busy(false); notify('Export failed',esc(e.message||e),'danger','error'); });
+}
+function remindNow(){
+  const id=$('fId').value; if(!id) return;
+  const ev=S.events.find(x=>x.id===id); if(!ev) return;
+  const pend=ev.attendees.filter(a=>a.status==='Pending').map(a=>a.who);
+  const d=diff(S.today,ev.date);
+  const when = d<0 ? 'The event date has already passed.' : d===0 ? 'The event is <b>today</b>.' : d===1 ? 'The event is <b>tomorrow</b>.' : 'The event is <b>'+d+' days</b> away.';
+  dialog({title:'Send reminder now?', icon:'info',
+    message:'An email about <b>'+esc(ev.title)+'</b> will be sent right away to: <b>'+pend.map(esc).join(', ')+'</b>.<br><br>'+when+' The scheduled 8:00 AM reminders will still go out as usual.',
+    buttons:[{label:'Cancel',value:false},{label:'Send now',value:true,cls:'primary'}]
+  }).then(ok=>{ if(!ok) return;
+    call('sendEventReminder',id).then(r=>{
+      let msg = r.sentTo.length ? 'Reminder emailed to <b>'+r.sentTo.map(esc).join(', ')+'</b>.' : 'No email was sent.';
+      if(r.noEmail.length) msg += '<br><br><span style="color:var(--pink)">No email on file for <b>'+r.noEmail.map(esc).join(', ')+'</b> — add it under <b>Employees</b>.</span>';
+      notify(r.sentTo.length?'Reminder sent':'Nothing sent', msg, r.sentTo.length?'success':'warn');
+    });
+  });
+}
+function rowDone(row,sig,who,title){
+  ask('Tag as Done?','Tag <b>'+esc(who)+'</b> as Done for <b>'+esc(title)+'</b>? Reminders for this will stop.','Tag as Done','success')
+    .then(ok=>{ if(!ok) return;
+      S.events.forEach(e=>e.attendees.forEach(a=>{ if(a.sig===sig) a.status='Done'; }));
+      render(); toast(who+' tagged as Done.');
+      bg('setRowStatus',row,sig,'Done');
+    });
+}
+function delEvent(){
+  const id=$('fId').value; if(!id) return;
+  const ev=S.events.find(x=>x.id===id), n=ev?ev.attendees.length:0;
+  ask('Delete this event?','<b>'+esc(ev?ev.title:'This event')+'</b> and its <b>'+n+' attendee row'+(n===1?'':'s')+'</b> will be removed from the Monitoring sheet. This cannot be undone.','Delete','danger')
+    .then(ok=>{ if(!ok) return;
+      S.events=S.events.filter(x=>x.id!==id);
+      closeForm(); render(); toast('Event deleted.');
+      bg('deleteEvent',id);
+    });
+}
+/* ---------- employees manager ---------- */
+const EMP_STATUSES=['Active','Inactive','Resigned'];
+function openEmp(){
+  $('empSearch').value=''; S.newEmp=false;
+  const show=()=>{ renderEmp(); $('empBg').style.display='flex'; };
+  if(S.employees.some(e=>e.email)) return show();
+  call('getPortalData').then(d=>{ load(d); render(); show(); }).catch(()=>{});   // e-mails are read from the sheet only here
+}
+function closeEmp(){ $('empBg').style.display='none'; }
+function newEmpRow(){ S.newEmp=true; $('empSearch').value=''; renderEmp(); }
+function renderEmp(){
+  const q=$('empSearch').value.trim().toLowerCase();
+  const list=S.employees.filter(e=>!q||e.name.toLowerCase().includes(q)||(e.email||'').toLowerCase().includes(q))
+    .sort((a,b)=>(b.active-a.active)||a.name.localeCompare(b.name));
+  let h = S.newEmp ? empRow({row:0,name:'',status:'Active',email:'',active:true},true) : '';
+  h += list.map(e=>empRow(e,false)).join('');
+  $('empBody').innerHTML = h || '<tr><td colspan="4" class="empty">No employees found.</td></tr>';
+  $('empCount').textContent = '· '+S.employees.filter(e=>e.active).length+' active / '+S.employees.length+' total';
+  if(S.newEmp) $('empBody').querySelector('input').focus();
+}
+function empRow(e,isNew){
+  const opts=EMP_STATUSES.slice(); if(e.status && !opts.includes(e.status)) opts.push(e.status);
+  return `<tr data-row="${e.row}" data-old="${esc(e.name)}" class="${isNew?'newrow':''}${e.active?'':' inact'}">
+    <td><input class="en" value="${esc(e.name)}" placeholder="Name" oninput="empDirty(this)" onkeydown="if(event.key==='Enter')saveEmp(this)"></td>
+    <td><select class="es" onchange="empDirty(this)">${opts.map(o=>`<option${o===e.status?' selected':''}>${esc(o)}</option>`).join('')}</select></td>
+    <td><input class="ee" type="email" value="${esc(e.email)}" placeholder="name@company.com" oninput="empDirty(this)" onkeydown="if(event.key==='Enter')saveEmp(this)"></td>
+    <td class="nw">${isNew
+      ? `<button class="btn primary sm" onclick="saveEmp(this)">Add</button> <button class="btn sm" onclick="S.newEmp=false;renderEmp()">Cancel</button>`
+      : `<button class="btn sm esave" disabled onclick="saveEmp(this)">Save</button>`}</td>
+  </tr>`;
+}
+function empDirty(el){ const b=el.closest('tr').querySelector('.esave'); if(b){ b.disabled=false; b.classList.add('primary'); } }
+function saveEmp(el){
+  const tr=el.closest('tr'), row=+tr.dataset.row, old=tr.dataset.old;
+  const emp={row, oldName:old, name:tr.querySelector('.en').value.trim(), status:tr.querySelector('.es').value,
+             email:tr.querySelector('.ee').value.trim(), renameHistory:false};
+  if(!emp.name) return notify('Name needed','Please enter the employee\'s <b>name</b>.','warn','user');
+  if(emp.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(emp.email)) return notify('Check the email','<b>'+esc(emp.email)+'</b> is not a valid email address.');
+  const go=()=>call('saveEmployee',emp).then(d=>{
+    S.newEmp=false; load(d); render(); renderEmp();
+    toast(row ? 'Employee "'+emp.name+'" updated.' : 'Employee "'+emp.name+'" added.');
+  });
+  if(row && old && old!==emp.name){
+    dialog({title:'Rename employee?', icon:'user',
+      message:'Rename <b>'+esc(old)+'</b> to <b>'+esc(emp.name)+'</b>.<br><br>Also update their past records in the Monitoring sheet? This keeps their training history together.',
+      buttons:[{label:'Cancel',value:null},{label:'Employees sheet only',value:'only'},{label:'Update history too',value:'all',cls:'primary'}]
+    }).then(v=>{ if(!v) return; emp.renameHistory = v==='all'; go(); });
+  } else go();
+}
+
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape' || (e.target && e.target.closest && e.target.closest('.addable'))) return;
+  if(_dlgDone) return _dlgDone(false);
+  if($('empBg').style.display==='flex') closeEmp(); else closeForm();
+});
+init();
+</script>
+<script type="module">
+/* Firebase SDK: loads Firestore, then tells the page it is ready (window.FB) */
+const V = '10.12.2';
+try {
+  const cfg = (window.TFMRC_CONFIG || {}).firebase || {};
+  if (!cfg.projectId || /PASTE/.test(cfg.projectId)) throw new Error('The Firebase settings in config.js are not filled in yet.');
+  const appM = await import('https://www.gstatic.com/firebasejs/' + V + '/firebase-app.js');
+  const fs = await import('https://www.gstatic.com/firebasejs/' + V + '/firebase-firestore.js');
+  const app = appM.initializeApp(cfg);
+  let db;
+  try { db = fs.initializeFirestore(app, { localCache: fs.persistentLocalCache({ tabManager: fs.persistentMultipleTabManager() }) }); }
+  catch (e) { db = fs.getFirestore(app); }
+  window.FB = { db, doc: fs.doc, setDoc: fs.setDoc, onSnapshot: fs.onSnapshot };
+} catch (e) { window.FB_ERROR = (e && e.message) || String(e); }
+window.dispatchEvent(new Event('fb-ready'));
+</script>
+</body>
+</html>
