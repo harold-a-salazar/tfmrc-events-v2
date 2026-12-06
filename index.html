@@ -236,6 +236,10 @@
   @keyframes rot{to{transform:rotate(360deg)}}
   .loading{position:fixed;inset:0;background:rgba(246,244,252,.7);display:flex;align-items:center;justify-content:center;z-index:70;font-weight:700;color:var(--purple)}
   @media(max-width:760px){header{flex-direction:column;align-items:flex-start;padding:14px 18px}.brand h1{font-size:22px}.vdiv{display:none}.wrap{padding:16px}}
+  .live-badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#EEF6D3;color:#15131E;border:1px solid #C8E772;white-space:nowrap}
+  .live-badge i{width:8px;height:8px;border-radius:50%;background:#6E9A1E;animation:lvpulse 2s infinite}
+  .live-badge.off{background:#FBE3EE;border-color:#D9578F}.live-badge.off i{background:#D9578F;animation:none}
+  @keyframes lvpulse{0%{box-shadow:0 0 0 0 rgba(110,154,30,.6)}70%{box-shadow:0 0 0 7px rgba(110,154,30,0)}100%{box-shadow:0 0 0 0 rgba(110,154,30,0)}}
 </style>
 </head>
 <body>
@@ -288,7 +292,7 @@
     <div class="card cal">
       <div class="calhead">
         <h2 id="monthTitle"></h2>
-        <button class="btn primary sm" onclick="refresh()">&#8635; Refresh</button>
+        <span class="live-badge" title="Changes from others appear automatically"><i></i><b>Live</b></span>
         <button class="btn outline sm" onclick="openForm()">+ Add Event</button>
       </div>
       <div class="dow"><div class="we">SUN</div><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div class="we">SAT</div></div>
@@ -299,7 +303,7 @@
     <div class="card listcard" id="listCard">
       <div class="calhead">
         <h2><span id="listTitle"></span><span class="listinfo" id="listInfo"></span></h2>
-        <button class="btn primary sm" onclick="refresh()">&#8635; Refresh</button>
+        <span class="live-badge" title="Changes from others appear automatically"><i></i><b>Live</b></span>
         <button class="btn outline sm" onclick="openForm()">+ Add Event</button>
       </div>
       <div class="tblwrap">
@@ -788,7 +792,7 @@ function refreshQuick(){
   $('quickAdd').innerHTML = left.length
     ? (left.length>1 ? `<span class="all" onclick="quickAddAll()" title="Add all ${left.length} remaining active employees">+ All (${left.length})</span>` : '') +
       left.map(n=>`<span onclick="quickAdd(${js(n)})">+ ${esc(n)}</span>`).join('')
-    : (S.names.length ? '' : '<em style="font-size:12px;color:var(--pink)">No active employees found — add names in the Employees sheet with Status = Active, then click Refresh.</em>');
+    : (S.names.length ? '' : '<em style="font-size:12px;color:var(--pink)">No active employees found — add names in the Employees sheet with Status = Active, then reopen the portal.</em>');
 }
 function quickAdd(n){
   const blank=[...$('attList').querySelectorAll('input')].find(i=>!i.value.trim());
@@ -981,6 +985,10 @@ try {
   window.FB = { db, doc: fs.doc, setDoc: fs.setDoc, onSnapshot: fs.onSnapshot };
 } catch (e) { window.FB_ERROR = (e && e.message) || String(e); }
 window.dispatchEvent(new Event('fb-ready'));
+</script>
+<script>
+(function(){function lb(){var on=navigator.onLine;document.querySelectorAll('.live-badge').forEach(function(el){el.classList.toggle('off',!on);el.querySelector('b').textContent=on?'Live':'Offline';el.title=on?'Changes from others appear automatically':'No internet \u2014 changes will show when you are back online';});}
+window.addEventListener('online',lb);window.addEventListener('offline',lb);document.addEventListener('DOMContentLoaded',lb);})();
 </script>
 </body>
 </html>
